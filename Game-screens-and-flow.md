@@ -1,6 +1,6 @@
 Game screens and flow
 
-WILL ADD IN A FLOWCHART IN HERE
+![flowchart](images/flowchart.png)
 
 Main menu will have 5 buttons:
 * Tutorial

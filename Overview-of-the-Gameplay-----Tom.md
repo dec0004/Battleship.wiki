@@ -1,5 +1,4 @@
-<h1>two fierce water warriors duke it out with missiles n shit</h1>
-<h2>nah but for real</h2>
+<h1>Two Fierce Water Warriors Duke It Out With Missiles/h1>
 
 <p>Two players engage in a recreation of naval combat on a 10x10 grid.
 Each player begins the game by placing ships of various sizes on their side of the board (hidden from their opponent).

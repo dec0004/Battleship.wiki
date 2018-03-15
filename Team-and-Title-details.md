@@ -6,4 +6,6 @@
 <p>Jordan de Carheil - 100894559</p>
 <p>Esther Phan - 101156726</p>
 <p>Tom Peters - 101348031</p>
+<p>Hannah Ajzenman - 1784110</p>
+<p>Brek Erizkan - 10156770</p>
 

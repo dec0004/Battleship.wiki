@@ -1,4 +1,4 @@
-<h1>Welcome to the Battleship wiki :D:D:D:D!</h1>
+<h1>The Team</h1>
 
 <p>Lab: 14:30 Thursday</p>
 <p>Team: 04</p>

@@ -1,0 +1,1 @@
+The selected coding convention will follow microsofts recommendation off of their website found at https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions

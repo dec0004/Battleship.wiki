@@ -70,3 +70,121 @@ Methods for drawing and interacting with the mouse:
 * draws a field showing attacks made and player ships' locations
 
 
+# Model folder
+
+## AIHardPlayer
+Hard level AI:
+* AI knows more than other levels
+* will try to destroy a ship when it has found 2 ship tiles
+* two AI states, searching for a ship and targeting the ship
+* generate appropriate coordinates
+
+## AIMediumPlayer
+Medium level AI:
+* same processes for hard level AI
+
+## AIOptions
+Shows different AI levels in an enumeration:
+* Easy - total random shooting
+* Medium - marks squares around hits
+* Hard - marks squares around hits but removes shots once it misses
+
+## AIPlayer
+A type of player that can randomly deploy ships, generate coordinates and shoot at tiles:
+* stores the location of last hit made, which determines difficulty
+* simulate think time by waiting a short period (SwinGame.Delay)
+
+## AttackResults
+Shows the results after a shot has been made:
+* result of attack
+* description of results
+* where attack occurred
+
+## BattleShipsGame
+Adds two players to the game, makes sure all ships are deployed before starting:
+* checks if players are destroyed
+* allows players to shoot and swap turns
+* notification of end of attack from player or AI
+* sound effect when attack is completed
+* assigns each player the other's grid as the enemy grid
+* game exits when all ships are destroyed
+
+## Direction
+Enumeration of the orientation of the ships:
+* LeftRight
+* UpDown
+
+## ISeaGrid
+Defines the read only interface of the grid:
+* allows each player to see and attack their opponent's grid
+* marks indicated tile as shot
+
+# Player
+Player has own grid, can see opponent's grid:
+* check if all ships are deployed and if all ships are destroyed
+* sets the enemy player's grid
+* tracks the number of shots the player has made
+* tracks total number of shots missed
+* place ships
+
+## ResultsofAttack
+Enumeration list of results:
+* hit - the player hit something
+* miss - the player missed
+* destroyed - the player destroyed a ship
+* shotalready - the location was already shot
+* gameover - the player killed all opponent's ships
+
+## SeaGrid
+The grid which the ships are deployed:
+* width and height of the seagrid
+* if the seagrid changes, it is redrawn
+* number of ships killed
+* checks if all ships are deployed
+* allow ships to be placed on the grid
+* add a ship to the seagrid
+* shows results of tiles that are hit
+
+## SeaGridAdapter
+Allows for change in a sea grid view:
+* causes grid to be redrawn
+* changes view from ship tile to sea tile 
+* widths and height of tile
+
+## Ship
+Details about the ship:
+* name and size
+* number of hits taken
+* location
+* add tile adds the ship tile
+* clears tile back to sea tile
+* type of ship
+* number of cells a ship occupies
+* records if ship is deployed
+
+## ShipName
+enumeration of names of ships:
+* None = 0
+* Tug = 1
+* Submarine = 2
+* Destroyer = 3
+* Battleship = 4
+* AircraftCarrier = 5
+
+## Tile
+* knows its location on the grid
+* knows if it is a ship
+* knows if it has been shot before
+* check if there is a ship and add ship to a tile
+* remove ship from tile
+* tell the grid what the tile is
+* allows a tile to be shot at
+* throws error if tile has been hit before
+
+## TileView
+Enumeration for values that are visible for a given tile:
+* sea - the viewer can see sea, may be masking a ship if viewed via sea adapter
+* miss - the viewer knows a site was attacked but nothing was hit
+* ship - the viewer can see a ship at this site
+* hit - the viewer knows the site was attacked and something was hit
+

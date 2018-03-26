@@ -119,7 +119,7 @@ Defines the read only interface of the grid:
 * allows each player to see and attack their opponent's grid
 * marks indicated tile as shot
 
-# Player
+## Player
 Player has own grid, can see opponent's grid:
 * check if all ships are deployed and if all ships are destroyed
 * sets the enemy player's grid

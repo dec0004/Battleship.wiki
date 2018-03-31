@@ -15,7 +15,7 @@ For the existing codebase:
 * SeaGridAdapter.vb
 * Ship.vb
 * ShipName.vb
-* Tile.vb 
+* Tile.vb - Add more 
 * TileView.vb - Done
 
 
@@ -32,14 +32,16 @@ For the existing codebase:
 
 ## Changes that need to be made when converting to C#:
 
-### 1. Comments must be changed to meet the conventions we're using for this project. Replace all comments so that they are like so:
+### 1. Comments must be changed to meet the conventions we're using for this project. 
+
+Replace all comments so that they are like so:
 
 ```
 // Comment here
 code here
 ```
 
-**Let's convert an existing comment as an example:**
+Let's convert an existing comment as an example:
 
 ```
     ''' <summary>
@@ -50,9 +52,18 @@ code here
     Public Property Shot() As Boolean
 ```
 
-**Will become:**
+Will become:
 ```
     // Has the tile been shot? Return true if the tile was shot
     Public Property Shot() As Boolean
 ```
-2. 
+
+
+### 2. Get rid of or trim down excessive comments
+
+Some files have too much space taken up by comments. Change the files below so that most of the comments are inline:
+
+TileView.vb
+ResultOfAttack.vb
+AIOption.vb
+Direction.vb

@@ -15,8 +15,8 @@ For the existing codebase:
 * SeaGridAdapter.vb
 * Ship.vb
 * ShipName.vb
-* Tile.vb
-* TileView.vb
+* Tile.vb 
+* TileView.vb - Done
 
 
 * DeploymentController.vb
@@ -30,10 +30,23 @@ For the existing codebase:
 * MenuController.vb
 * UtilityFunction.vb
 
-## Changes that need to be made:
+## Changes that need to be made when converting to C#:
 
-1. Comments must be changed to meet the conventions we're using for this project. Replace all comments so that they are like so:
+### 1. Comments must be changed to meet the conventions we're using for this project. Replace all comments so that they are like so:
 
-// comment here
+// Comment here
+code here
+
+**Let's convert an existing comment as an example:**
+
+''' <summary>**
+''' Has the tile been shot?**
+''' </summary>**
+''' <value>indicate if the tile has been shot</value>**
+''' <returns>true if the tile was shot</returns>**
+
+**Will become:**
+
+// Has the tile been shot? Return true if the tile was shot
 
 2. 

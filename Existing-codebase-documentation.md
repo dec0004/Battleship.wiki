@@ -34,19 +34,25 @@ For the existing codebase:
 
 ### 1. Comments must be changed to meet the conventions we're using for this project. Replace all comments so that they are like so:
 
+```
 // Comment here
 code here
+```
 
 **Let's convert an existing comment as an example:**
 
-''' <summary>**
-''' Has the tile been shot?**
-''' </summary>**
-''' <value>indicate if the tile has been shot</value>**
-''' <returns>true if the tile was shot</returns>**
+```
+    ''' <summary>
+    ''' Has the tile been shot?
+    ''' </summary>
+    ''' <value>indicate if the tile has been shot</value>
+    ''' <returns>true if the tile was shot</returns>
+    Public Property Shot() As Boolean
+```
 
 **Will become:**
-
-// Has the tile been shot? Return true if the tile was shot
-
+```
+    // Has the tile been shot? Return true if the tile was shot
+    Public Property Shot() As Boolean
+```
 2. 

@@ -33,15 +33,24 @@ For the existing codebase:
 
 
 
+
+
 ## Issues with the current codebase's comments
 
-### 1. The comment describing the purpose of the SeaGridAdapter class is confusing.
+1. The comment describing the purpose of the SeaGridAdapter class is confusing. It needs to be reworded so it's easier to understand what it does
 
-Needs to be reworded so it's easier to understand what it does
+2. AIPlayer > Location class - Comments for the shared operators don't explain enough. Comments for the two operators should explain the **'why'** as well as the 'how' for the code below.
 
-### 2. 
+3. 
 
 
+
+
+
+
+.
+
+.
 
 ## Changes that need to be made when converting to C#:
 
@@ -91,6 +100,6 @@ Some files have too much space taken up by comments. Change the files below so t
 
 1. Tile.vb - Reword the comment above the constructor 
 2. Shipname.vb - Fix spelling mistakes in the comments
-3. AIoption.vb - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
-4.
+3. AIOption.vb - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
+4. AIPlayer.vb - Fix spelling mistakes in the comments
 5.

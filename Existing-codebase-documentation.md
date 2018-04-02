@@ -1,7 +1,7 @@
 For the existing codebase:
 
 
-* AIHardPlayer.vb
+* AIHardPlayer.vb - Done
 * AIMediumPlayer.vb - Done
 * AIOption.vb
 * AIPlayer.vb - Done
@@ -49,7 +49,9 @@ For the existing codebase:
 
 6. AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.
 
-7. 
+7. Player - The comment summarising the player class the following text: "A Player can also attach." Complete the sentence.
+
+8. 
 
 
 
@@ -117,3 +119,4 @@ Once each is fixed, please strike through them. For example; * ~~Add quick fixes
 * AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct
 * AIHardPlayer - Reword the comment for the RemoveShotsAround and ProcessHit functions so they're easier to read
 * AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function
+* 

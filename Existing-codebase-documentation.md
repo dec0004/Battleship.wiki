@@ -116,3 +116,4 @@ Once each is fixed, please strike through them. For example; * ~~Add quick fixes
 * AIHardPlayer > Target class - Add a comment for the constructor
 * AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct
 * AIHardPlayer - Reword the comment for the RemoveShotsAround and ProcessHit functions so they're easier to read
+* AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function

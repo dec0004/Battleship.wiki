@@ -2,9 +2,9 @@ For the existing codebase:
 
 
 * AIHardPlayer.vb
-* AIMediumPlayer.vb
+* AIMediumPlayer.vb - Done
 * AIOption.vb
-* AIPlayer.vb
+* AIPlayer.vb - Done
 * AttackResult.vb
 * BattleShipsGame.vb
 * Direction.vb - Done - Fine
@@ -35,13 +35,17 @@ For the existing codebase:
 
 
 
-## Issues with the current codebase's comments
+## Major issues with comments/documentation in the current codebase
 
 1. The comment describing the purpose of the SeaGridAdapter class is confusing. It needs to be reworded so it's easier to understand what it does
 
 2. AIPlayer > Location class - Comments for the shared operators don't explain enough. Comments for the two operators should explain the **'why'** as well as the 'how' for the code below.
 
-3. 
+3. AIMediumPlayer > GenerateCoords function - Comment describing the do while loop should be changed to better describe what the exit conditions are. Once done, also copy/paste the new comment to the AIHardPlayer > GenerateCoords function.
+
+4. AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.
+
+5. 
 
 
 
@@ -98,8 +102,13 @@ Some files have too much space taken up by comments. Change the files below so t
 
 ### Other quick fixes to do:
 
-1. Tile.vb - Reword the comment above the constructor 
-2. Shipname.vb - Fix spelling mistakes in the comments
-3. AIOption.vb - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
-4. AIPlayer.vb - Fix spelling mistakes in the comments
-5.
+Once each is fixed, please strike through them. For example; * ~~Add quick fixes section~~ 
+
+* Tile - Reword the comment above the constructor
+* Shipname - Fix spelling mistakes in the comments
+* AIOption - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
+* AIPlayer - Fix spelling mistakes in the comments
+* AIMediumPlayer - Fix spelling mistakes in the comments
+* AIHardPlayer > Target class - Add a comment for the constructor
+* AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct
+* 

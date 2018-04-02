@@ -7,15 +7,15 @@ For the existing codebase:
 * AIPlayer.vb
 * AttackResult.vb
 * BattleShipsGame.vb
-* Direction.vb
+* Direction.vb - Done - Fine
 * ISeaGrid.vb
 * Player.vb
-* ResultOfAttack.vb
+* ResultOfAttack.vb - Done - Fine
 * SeaGrid.vb
 * SeaGridAdapter.vb
 * Ship.vb
-* ShipName.vb
-* Tile.vb - Add more 
+* ShipName.vb - Done 
+* Tile.vb - Done - All functions well commented
 * TileView.vb - Done
 
 
@@ -29,6 +29,19 @@ For the existing codebase:
 * HighScoreController.vb
 * MenuController.vb
 * UtilityFunction.vb
+
+
+
+
+## Issues with the current codebase's comments
+
+### 1. The comment describing the purpose of the SeaGridAdapter class is confusing.
+
+Needs to be reworded so it's easier to understand what it does
+
+### 2. 
+
+
 
 ## Changes that need to be made when converting to C#:
 
@@ -63,7 +76,21 @@ Will become:
 
 Some files have too much space taken up by comments. Change the files below so that most of the comments are inline:
 
-TileView.vb
-ResultOfAttack.vb
-AIOption.vb
-Direction.vb
+* TileView.vb
+* ResultOfAttack.vb
+* AIOption.vb
+* Direction.vb
+
+
+### 3.
+
+
+
+
+### Other quick fixes to do:
+
+1. Tile.vb - Reword the comment above the constructor 
+2. Shipname.vb - Fix spelling mistakes in the comments
+3. AIoption.vb - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
+4.
+5.

@@ -45,7 +45,11 @@ For the existing codebase:
 
 4. AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.
 
-5. 
+5. AIHardPlayer > ProcessDestroy function - Add a comment that states the purpose of the foundOriginal variable.
+
+6. AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.
+
+7. 
 
 
 
@@ -111,4 +115,4 @@ Once each is fixed, please strike through them. For example; * ~~Add quick fixes
 * AIMediumPlayer - Fix spelling mistakes in the comments
 * AIHardPlayer > Target class - Add a comment for the constructor
 * AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct
-* 
+* AIHardPlayer - Reword the comment for the RemoveShotsAround and ProcessHit functions so they're easier to read

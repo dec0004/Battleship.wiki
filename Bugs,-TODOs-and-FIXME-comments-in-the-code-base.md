@@ -20,5 +20,7 @@ These were the comments found in the code base:
 
 **Line 140 - DrawSettings function:** "'SwinGame.DrawText("Settings", Color.White, GameFont("ArialLarge"), 50, 50)" - Line of code is commented out
 
+**Line 175 - DrawButtons function:** "'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)' - Line of code is commented out
+
 
 By Huseyin Erozkan

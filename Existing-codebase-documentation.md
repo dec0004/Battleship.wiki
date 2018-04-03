@@ -13,7 +13,7 @@ For the existing codebase:
 * ResultOfAttack.vb - Done - Fine
 * SeaGrid.vb
 * SeaGridAdapter.vb
-* Ship.vb
+* Ship.vb - Done
 * ShipName.vb - Done 
 * Tile.vb - Done - All functions well commented
 * TileView.vb - Done
@@ -21,13 +21,13 @@ For the existing codebase:
 
 * DeploymentController.vb
 * DiscoveryController.vb
-* EndingGameController.vb
+* EndingGameController.vb - Done
 * GameController.vb
 * GameLogic.vb - Done
 * GameResources.vb - Done
 * GameState.vb - Done
 * HighScoreController.vb
-* MenuController.vb
+* MenuController.vb - Done
 * UtilityFunction.vb
 
 
@@ -70,7 +70,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 12. MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.
 
-13. 
+13. Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.
 
 14. 
 
@@ -136,5 +136,8 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * Player > Hits property - Add a brief comment describing what it does
 * Player > Score property - Add a brief comment describing why the score is calculated the way it is
 * MenuController - Fix spelling mistakes/grammatical errors
+* Ship - Fix spelling mistakes/grammatical errors in the summary
+* EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do
+* DiscoveryController - Fix spelling mistakes/grammatical errors
 
 Done by Huseyin Erozkan

@@ -3,7 +3,7 @@ For the existing codebase:
 
 * AIHardPlayer.vb - Done
 * AIMediumPlayer.vb - Done
-* AIOption.vb
+* AIOption.vb - done
 * AIPlayer.vb - Done
 * AttackResult.vb
 * BattleShipsGame.vb
@@ -24,7 +24,7 @@ For the existing codebase:
 * EndingGameController.vb
 * GameController.vb
 * GameLogic.vb - Done
-* GameResources.vb
+* GameResources.vb - Done
 * GameState.vb - Done
 * HighScoreController.vb
 * MenuController.vb
@@ -33,6 +33,9 @@ For the existing codebase:
 
 
 ## Overview of current comments/documentation
+
+Some functions and variables that are simple or self-explanatory have no comments, and should probably stay that way. Most of the functions/variables in GameResources for example.
+
 
 
 
@@ -56,7 +59,7 @@ For the existing codebase:
 
 9. Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.
 
-10. 
+10. GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.
 
 11. 
 
@@ -128,3 +131,6 @@ Once each is fixed, please strike through them. For example; * ~~Add quick fixes
 * AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function
 * Player > Hits property - Add a brief comment describing what it does
 * Player > Score property - Add a brief comment describing why the score is calculated the way it is
+
+
+Done by Huseyin Erozkan

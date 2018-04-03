@@ -16,4 +16,9 @@ These were the comments found in the code base:
 
 **Line 127 - DrawGameMenu function:** "'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50)" - Line of code is commented out
 
+**Line 139 - DrawSettings function:** "'Clears the Screen to Black"  - Refers to non-existent or commented-out code.
+
+**Line 140 - DrawSettings function:** "'SwinGame.DrawText("Settings", Color.White, GameFont("ArialLarge"), 50, 50)" - Line of code is commented out
+
+
 By Huseyin Erozkan

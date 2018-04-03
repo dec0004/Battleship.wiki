@@ -73,9 +73,10 @@ Some comments in the code have grammatical errors or simply don't explain well e
 13. 
 
 14. 
-.
 
-.
+
+&nbsp;
+
 
 ## Changes that need to be made when converting to C#:
 
@@ -105,6 +106,7 @@ Will become:
     Public Property Shot() As Boolean
 ```
 
+&nbsp;
 
 ### 2. Get rid of or trim down excessive comments
 
@@ -116,10 +118,7 @@ Some classes have too much space taken up by comments. Edit the classes below so
 * Direction
 * GameState
 
-### 3.
-
-
-
+&nbsp;
 
 ### Other quick fixes to do:
 

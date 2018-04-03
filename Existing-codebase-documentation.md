@@ -68,7 +68,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 11. MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours. 
 
-12. 
+12. MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.
 
 13. 
 

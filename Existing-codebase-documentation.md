@@ -41,6 +41,11 @@ Some functions and variables that are simple or self-explanatory have no comment
 
 ## Major issues with comments/documentation in the current codebase
 
+Some comments in the code have grammatical errors or simply don't explain well enough what the code is doing/used for. As a result, the code is much more difficult to read and understand. The issues found below are issues that need to be fixed:
+
+&nbsp;
+
+
 1. The comment describing the purpose of the SeaGridAdapter class is confusing. It needs to be reworded so it's easier to understand what it does
 
 2. AIPlayer > Location class - Comments for the shared operators don't explain enough. Comments for the two operators should explain the **'why'** as well as the 'how' for the code below.
@@ -61,7 +66,7 @@ Some functions and variables that are simple or self-explanatory have no comment
 
 10. GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.
 
-11. 
+11. MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours. 
 
 12. 
 
@@ -118,7 +123,7 @@ Some classes have too much space taken up by comments. Edit the classes below so
 
 ### Other quick fixes to do:
 
-Once each is fixed, please strike through them. For example; * ~~Add quick fixes section~~ 
+Once each is completed, please strike through them. For example; ~~Add quick fixes section~~ 
 
 * Tile - Reword the comment above the constructor
 * Shipname - Fix spelling mistakes in the comments
@@ -131,6 +136,6 @@ Once each is fixed, please strike through them. For example; * ~~Add quick fixes
 * AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function
 * Player > Hits property - Add a brief comment describing what it does
 * Player > Score property - Add a brief comment describing why the score is calculated the way it is
-
+* MenuController - Fix spelling mistakes/grammatical errors
 
 Done by Huseyin Erozkan

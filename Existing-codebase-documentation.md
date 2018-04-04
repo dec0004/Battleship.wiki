@@ -19,7 +19,7 @@ For the existing codebase:
 * TileView.vb - Done
 
 
-* DeploymentController.vb
+* DeploymentController.vb - Done
 * DiscoveryController.vb - Done
 * EndingGameController.vb - Done
 * GameController.vb - Done
@@ -142,5 +142,6 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do
 * DiscoveryController - Fix spelling mistakes/grammatical errors
 * GameController - Fix spelling mistakes/grammatical errors
+* DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for.
 
 Done by Huseyin Erozkan

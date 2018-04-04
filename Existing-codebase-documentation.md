@@ -1,37 +1,3 @@
-For the existing codebase:
-
-
-* AIHardPlayer.vb - Done
-* AIMediumPlayer.vb - Done
-* AIOption.vb - done
-* AIPlayer.vb - Done
-* AttackResult.vb - Done
-* BattleShipsGame.vb - Done
-* Direction.vb - Done - Fine
-* ISeaGrid.vb - Done
-* Player.vb - Done
-* ResultOfAttack.vb - Done - Fine
-* SeaGrid.vb - Done
-* SeaGridAdapter.vb
-* Ship.vb - Done
-* ShipName.vb - Done 
-* Tile.vb - Done - All functions well commented
-* TileView.vb - Done
-
-
-* DeploymentController.vb - Done
-* DiscoveryController.vb - Done
-* EndingGameController.vb - Done
-* GameController.vb - Done
-* GameLogic.vb - Done
-* GameResources.vb - Done
-* GameState.vb - Done
-* HighScoreController.vb - Done
-* MenuController.vb - Done
-* UtilityFunction.vb
-
-
-
 ## Overview of current comments/documentation
 
 Some functions and variables that are simple or self-explanatory have no comments, and should probably stay that way. Most of the functions/variables in GameResources for example.

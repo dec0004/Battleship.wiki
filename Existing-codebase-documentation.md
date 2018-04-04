@@ -5,13 +5,13 @@ For the existing codebase:
 * AIMediumPlayer.vb - Done
 * AIOption.vb - done
 * AIPlayer.vb - Done
-* AttackResult.vb
+* AttackResult.vb - Done
 * BattleShipsGame.vb - Done
 * Direction.vb - Done - Fine
-* ISeaGrid.vb
+* ISeaGrid.vb - Done
 * Player.vb - Done
 * ResultOfAttack.vb - Done - Fine
-* SeaGrid.vb
+* SeaGrid.vb - Done
 * SeaGridAdapter.vb
 * Ship.vb - Done
 * ShipName.vb - Done 
@@ -26,7 +26,7 @@ For the existing codebase:
 * GameLogic.vb - Done
 * GameResources.vb - Done
 * GameState.vb - Done
-* HighScoreController.vb
+* HighScoreController.vb - Done
 * MenuController.vb - Done
 * UtilityFunction.vb
 
@@ -45,36 +45,33 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 &nbsp;
 
+1. AIPlayer > Location class - Comments for the shared operators don't explain enough. Comments for the two operators should explain the **'why'** as well as the 'how' for the code below.
 
-1. The comment describing the purpose of the SeaGridAdapter class is confusing. It needs to be reworded so it's easier to understand what it does
+2. AIMediumPlayer > GenerateCoords function - Comment describing the do while loop should be changed to better describe what the exit conditions are. Once done, also copy/paste the new comment to the AIHardPlayer > GenerateCoords function.
 
-2. AIPlayer > Location class - Comments for the shared operators don't explain enough. Comments for the two operators should explain the **'why'** as well as the 'how' for the code below.
+3. AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.
 
-3. AIMediumPlayer > GenerateCoords function - Comment describing the do while loop should be changed to better describe what the exit conditions are. Once done, also copy/paste the new comment to the AIHardPlayer > GenerateCoords function.
+4. AIHardPlayer > ProcessDestroy function - Add a comment that states the purpose of the foundOriginal variable.
 
-4. AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.
+5. AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.
 
-5. AIHardPlayer > ProcessDestroy function - Add a comment that states the purpose of the foundOriginal variable.
+6. Player - The comment summarising the player class the following text: "A Player can also attach." Complete the sentence.
 
-6. AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.
+7. Player - Both GetShipEnumerator and GetEnumerator functions have the same comment. This is most likely due to both the functions behaving exactly the same way. Either change one of the comments or remove one of the functions.
 
-7. Player - The comment summarising the player class the following text: "A Player can also attach." Complete the sentence.
+8. Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.
 
-8. Player - Both GetShipEnumerator and GetEnumerator functions have the same comment. This is most likely due to both the functions behaving exactly the same way. Either change one of the comments or remove one of the functions.
+9. GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.
 
-9. Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.
+10. MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours. 
 
-10. GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.
+11. MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.
 
-11. MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours. 
+12. Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.
 
-12. MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.
+13. DeploymentController - It's hard to understand what some of the constants are used for. Add inline comments to them.
 
-13. Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.
-
-14. DeploymentController - It's hard to understand what some of the constants are used for. Add inline comments to them.
-
-15. 
+14. SeaGridAdapter - Reword the class'es summary.
 
 
 &nbsp;
@@ -142,6 +139,7 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do
 * DiscoveryController - Fix spelling mistakes/grammatical errors
 * GameController - Fix spelling mistakes/grammatical errors
-* DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for.
+* DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for
+* UtitilityFunctions - Add brief comments for each uncommented function
 
 Done by Huseyin Erozkan

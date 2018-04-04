@@ -52,5 +52,3 @@ These were the bugs, TODOs or FIXME comments found in the code base:
 
 
 &nbsp;
-
-By Huseyin Erozkan

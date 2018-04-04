@@ -2,6 +2,8 @@ Game screens and flow
 
 ![flowchart](images/flowchart.png)
 
+![main menu](images/Mainmenu.png)
+
 Main menu will have 5 buttons:
 * Tutorial
 * Play

@@ -6,7 +6,7 @@ For the existing codebase:
 * AIOption.vb - done
 * AIPlayer.vb - Done
 * AttackResult.vb
-* BattleShipsGame.vb
+* BattleShipsGame.vb - Done
 * Direction.vb - Done - Fine
 * ISeaGrid.vb
 * Player.vb - Done
@@ -20,9 +20,9 @@ For the existing codebase:
 
 
 * DeploymentController.vb
-* DiscoveryController.vb
+* DiscoveryController.vb - Done
 * EndingGameController.vb - Done
-* GameController.vb
+* GameController.vb - Done
 * GameLogic.vb - Done
 * GameResources.vb - Done
 * GameState.vb - Done
@@ -72,7 +72,9 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 13. Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.
 
-14. 
+14. DeploymentController - It's hard to understand what some of the constants are used for. Add inline comments to them.
+
+15. 
 
 
 &nbsp;
@@ -139,5 +141,6 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * Ship - Fix spelling mistakes/grammatical errors in the summary
 * EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do
 * DiscoveryController - Fix spelling mistakes/grammatical errors
+* GameController - Fix spelling mistakes/grammatical errors
 
 Done by Huseyin Erozkan

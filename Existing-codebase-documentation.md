@@ -1,6 +1,12 @@
 ## Overview of current comments/documentation
 
-Some functions and variables that are simple or self-explanatory have no comments, and should probably stay that way. Most of the functions/variables in GameResources for example.
+The comments in the code base are up to date. Most blocks of code have comments explaining what they're used for. 
+
+Some functions and variables that are simple or self-explanatory have no comments, and should probably stay that way. Most of the functions/variables in GameResources for example. 
+
+Some comments can be removed/minimised in the interest of saving space. Most of the public properties, for example, are easy to understand therefore don't need much comments.
+
+There are a few issues that need to be fixed.
 
 &nbsp;
 
@@ -38,9 +44,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 14. SeaGridAdapter - Reword the class'es summary.
 
-
 &nbsp;
-
 
 ## Changes that need to be made when converting to C#:
 
@@ -106,5 +110,3 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * GameController - Fix spelling mistakes/grammatical errors
 * DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for
 * UtitilityFunctions - Add brief comments for each uncommented function
-
-Done by Huseyin Erozkan

@@ -6,5 +6,6 @@
 6. Option to save and load games (Hannah)
 7. Allowing player vs player instead of just player vs AI (Hannah)
 8. Allow 'lifelines' i.e if you miss a ship, you can have one more turn before the AI's turn (Hannah)
-
+9. Creating ships that have different shapes, for example a hexagon-shaped ship that takes up a 3x4 space. Can lead to interesting games. (Huseyin)
+10. Option to change the game's theme/look. For example, the player can choose a pen-and-paper type look, or the classic board-game visual style. (Huseyin)
 

@@ -2,8 +2,7 @@
 
 Some functions and variables that are simple or self-explanatory have no comments, and should probably stay that way. Most of the functions/variables in GameResources for example.
 
-
-
+&nbsp;
 
 ## Major issues with comments/documentation in the current codebase
 

@@ -16,6 +16,7 @@ The player can also click on tutorial, which will take them to a tutorial page, 
 Here are a few quick sketches of what each screen will look like:
 
 Main menu
+
 ![main menu](images/Mainmenu.png)
 
 Tutorial

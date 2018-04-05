@@ -10,6 +10,8 @@ UI issues:
 
 Bugs:
 
+*AI is al
+* Game does not save high scores if player exits
 * When a user tries to place a battleship, it gets placed 4 squares below where it should be. (Huseyin)
 * When a player clicks on play, sometimes it gives off an error that the ship can't fit on the board (Huseyin)
 * When clicking arrows when setting up game, the arrows sometimes remove ship from board and doesnt shift it(Jordan)

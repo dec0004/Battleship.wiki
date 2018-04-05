@@ -10,7 +10,8 @@ UI issues:
 
 Bugs:
 
-*AI is al
+* When a player clicks on the square that was already hit, it registers the hit when it shouldn't
+* AI is always on hard difficulty
 * Game does not save high scores if player exits
 * When a user tries to place a battleship, it gets placed 4 squares below where it should be. (Huseyin)
 * When a player clicks on play, sometimes it gives off an error that the ship can't fit on the board (Huseyin)

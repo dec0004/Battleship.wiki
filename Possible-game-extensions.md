@@ -10,4 +10,10 @@
 10. Option to change the game's theme/look. For example, the player can choose a pen-and-paper type look, or the classic board-game visual style. (Huseyin)
 11. Music that changes depending on how many ships the player/opponent has remaining, increasing in BPM/hostility. (Tom)
 12. Redesigned main menu with easier to use interface. (Tom)
+13. allowing players to see the ships they have destroyed, since the game already tells you when you have sunken it (Esther)
+14. Different style game board that can be made of different shapes and sizes (Esther)
+15. Option to go back to main menu when on ship placement screen (Esther)
+16. volume control (Esther)
+17. option to forfeit (Esther)
+18. option to change difficulty on ship placement screen (Esther)
 

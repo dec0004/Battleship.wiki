@@ -188,3 +188,109 @@ Enumeration for values that are visible for a given tile:
 * ship - the viewer can see a ship at this site
 * hit - the viewer knows the site was attacked and something was hit
 
+# Resource Folder
+
+### highscores.txt
+keeps track of high scores within the game for display in all games
+
+### SwinGame.icns
+SwinGame for Macintosh
+
+### SwinGame.ico
+SwinGame for Windows
+
+## animations folder
+
+### splash.txt
+animation for loading screen
+
+### startup.txt
+animation for startup screen
+
+## bundles folder
+
+### FileDialog.txt
+File dialog for bundles
+
+### splash.txt
+part of loading screen animation
+
+## fonts folder
+
+### ariel.ttf
+title screen font
+
+### cour.ttf
+font for score screen and game font
+
+### ffaccess.ttf
+main menu font
+
+## images folder
+
+### backgrounds
+these images make up the main title screen
+* main_page.jpg
+* discover.jpg
+* deploy.jpg
+
+### deployment
+these images are used as the buttons on the deployment screen:
+* deploy_dir_button_horiz.png
+* deploy_dir_button_vert.png
+* deploy_button_hl.png
+* deploy_play_button.png
+* deploy_randomize_button.png
+
+### ships
+these images to create the ships
+* all images starting with "ship_deploy" 
+
+### loading screen
+these images create the loading screen:
+* SplashBack.png
+* SwinGameAni.jpg
+* loader_full.png
+* loader_empty.png
+
+### FileDialog pictures
+these images make up the file dialog 
+* fdFile.png
+* fdFolder.png
+* all images starting with "FileDialog"
+
+### explosion effects
+these images create the explosion effects
+* explosion.png
+* splash.png
+
+## panels folder
+
+### FileDialog.txt
+file dialog for panels
+
+## sounds folder
+
+### error.wav
+sound played during a player control error
+
+### hit.wav
+sound played when a player makes a hit in-game
+
+### horrordrone.mp3
+main background music
+
+### lose.wav
+sound made when a player has lost
+
+### sink.wav
+sound made when a player has sunken a ship
+
+### SwinGameStart.ogg
+loading screen music
+
+### watershot.wav
+sound played when a player misses
+
+### winner.wav
+sound played when a player wins

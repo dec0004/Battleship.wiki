@@ -8,4 +8,6 @@
 8. Allow 'lifelines' i.e if you miss a ship, you can have one more turn before the AI's turn (Hannah)
 9. Creating ships that have different shapes, for example a hexagon-shaped ship that takes up a 3x4 space. Can lead to interesting games. (Huseyin)
 10. Option to change the game's theme/look. For example, the player can choose a pen-and-paper type look, or the classic board-game visual style. (Huseyin)
+11. Music that changes depending on how many ships the player/opponent has remaining, increasing in BPM/hostility. (Tom)
+12. Redesigned main menu with easier to use interface. (Tom)
 

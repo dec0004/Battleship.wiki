@@ -14,10 +14,13 @@ List any functional issues in the game itself.
 * Clicking in top right tiles when placing ships removes the play button (Hannah)
 * Cannot play game when Easy is selected (Hannah)
 * Game freezes when it is finished and immediately goes back to the main menu (Hannah)
-
+* Winner and loser of game is sometimes not displayed (Esther)
+* error sound is played sometimes when resetting ship placement (Esther)
+* unable to continue after moving a ship placement; if you select another ship to move then you can (Esther)
+* high score screen has a limit of only three letters for recording, but when typing only displays two (Esther)
 
 ## Game rules/logic:
 
 * AI shows a hit when it missed(Jordan)
-* The AI gets consecutive moves when a hit is recorded(Jordan)
+* The AI and player get consecutive moves when a hit is recorded (Jordan)
 * No delay when AI gets a hit (Hannah)

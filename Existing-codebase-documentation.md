@@ -36,7 +36,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 10. ~~MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours.~~ Done - Added comments to better describe what HandleSetupMenuInput() does - Huseyin 
 
-11. MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.
+11. ~~MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.~~ Done - Huseyin
 
 12. Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.
 

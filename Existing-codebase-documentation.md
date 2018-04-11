@@ -18,7 +18,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 1. AIPlayer > Location class - Comments for the shared operators don't explain enough. Comments for the two operators should explain the **'why'** as well as the 'how' for the code below.
 
-2. AIMediumPlayer > GenerateCoords function - Comment describing the do while loop should be changed to better describe what the exit conditions are. Once done, also copy/paste the new comment to the AIHardPlayer > GenerateCoords function.
+2. ~~AIMediumPlayer > GenerateCoords function - Comment describing the do while loop should be changed to better describe what the exit conditions are. Once done, also copy/paste the new comment to the AIHardPlayer > GenerateCoords function.~~ Done - Huseyin
 
 3. AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.
 

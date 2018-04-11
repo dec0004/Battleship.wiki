@@ -30,7 +30,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 7. Player - Both GetShipEnumerator and GetEnumerator functions have the same comment. This is most likely due to both the functions behaving exactly the same way. Either change one of the comments or remove one of the functions.
 
-8. Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.
+8. ~~Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.~~ Done - Huseyin
 
 9. GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.
 

@@ -38,11 +38,11 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 11. ~~MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.~~ Done - Huseyin
 
-12. Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.
+12. ~~Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.~~ Done - Huseyin
 
 13. DeploymentController - It's hard to understand what some of the constants are used for. Add inline comments to them.
 
-14. SeaGridAdapter - Reword the class'es summary.
+14. ~~SeaGridAdapter - Reword the class'es summary.~~ Done - Huseyin
 
 &nbsp;
 
@@ -70,7 +70,8 @@ Let's convert an existing comment as an example:
 
 Will become:
 ```
-    // Has the tile been shot? Return true if the tile was shot
+    // Has the tile been shot? 
+    // Return true if the tile was shot
     Public Property Shot() As Boolean
 ```
 
@@ -80,7 +81,7 @@ Will become:
 
 Some classes have too much space taken up by comments. Edit the classes below so that most of the comments are inline:
 
-* TileView
+* ~~TileView~~ Done - Huseyin
 * ResultOfAttack
 * AIOption
 * Direction

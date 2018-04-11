@@ -129,8 +129,8 @@ Files left:
 * Player
 * ResultOfAttack
 * SeaGrid
-* SeaGridAdapter
-* Ship
+* ~~SeaGridAdapter~~ Done - Huseyin
+* ~~Ship~~ Done - Huseyin
 * ShipName
 * ~~Tile~~ Done - Huseyin
 * ~~TileView~~ Done - Huseyin

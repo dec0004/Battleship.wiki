@@ -118,20 +118,20 @@ After converting the codebase to C#, some of the comments have disappeared. Comb
 
 Files left:
 
-* AIHardPlayer
-* AIMediumPlayer
-* AIOption
-* AIPlayer
-* AttackResult
-* BattleShipsGame
-* Direction
-* ISeaGrid
-* Player
+* ~~AIHardPlayer~~ Done - Huseyin
+* ~~AIMediumPlayer~~ Done - Huseyin
+* ~~AIOption~~ Done - Huseyin
+* **AIPlayer - NEEDS TO BE FIXED BEFORE WORKING ON COMMENTS**
+* ~~AttackResult~~ Done - Huseyin
+* ~~BattleShipsGame~~ Done - Huseyin
+* ~~Direction~~ Not needed
+* **ISeaGrid - NEEDS TO BE FIXED BEFORE WORKING ON COMMENTS**
+* ~~Player~~ Done - Huseyin
 * ResultOfAttack
 * SeaGrid
 * ~~SeaGridAdapter~~ Done - Huseyin
 * ~~Ship~~ Done - Huseyin
-* ShipName
+* ~~ShipName~~ Not needed
 * ~~Tile~~ Done - Huseyin
 * ~~TileView~~ Done - Huseyin
 * DeploymentController

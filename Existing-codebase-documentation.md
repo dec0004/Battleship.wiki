@@ -20,7 +20,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 2. ~~AIMediumPlayer > GenerateCoords function - Comment describing the do while loop should be changed to better describe what the exit conditions are. Once done, also copy/paste the new comment to the AIHardPlayer > GenerateCoords function.~~ Done - Huseyin
 
-3. AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.
+3. ~~AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.~~ Done - Huseyin
 
 4. AIHardPlayer > ProcessDestroy function - Add a comment that states the purpose of the foundOriginal variable.
 
@@ -40,7 +40,7 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 12. ~~Ship > constructor function - It's not clear why a new list of tiles is created. Add a comment that states why it's created.~~ Done - Huseyin
 
-13. DeploymentController - It's hard to understand what some of the constants are used for. Add inline comments to them.
+13. ~~DeploymentController - It's hard to understand what some of the constants are used for. Add inline comments to them.~~ Not needed
 
 14. ~~SeaGridAdapter - Reword the class'es summary.~~ Done - Huseyin
 
@@ -93,7 +93,7 @@ Some classes have too much space taken up by comments. Edit the classes below so
 
 Once each is completed, please strike through them. For example; ~~Add quick fixes section~~ 
 
-* Tile - Reword the comment above the constructor
+* ~~Tile - Reword the comment above the constructor~~ Done - Huseyin
 * Shipname - Fix spelling mistakes in the comments
 * AIOption - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
 * AIPlayer - Fix spelling mistakes in the comments
@@ -111,3 +111,36 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * GameController - Fix spelling mistakes/grammatical errors
 * DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for
 * UtitilityFunctions - Add brief comments for each uncommented function
+
+## NOTE:
+
+After converting the codebase to C#, some of the comments have disappeared. Comb through all the files and add the missing comments.
+
+Files left:
+
+* AIHardPlayer
+* AIMediumPlayer
+* AIOption
+* AIPlayer
+* AttackResult
+* BattleShipsGame
+* Direction
+* ISeaGrid
+* Player
+* ResultOfAttack
+* SeaGrid
+* SeaGridAdapter
+* Ship
+* ShipName
+* ~~Tile~~ Done - Huseyin
+* ~~TileView~~ Done - Huseyin
+* DeploymentController
+* DiscoverController
+* EndingGameController
+* GameController
+* GameLogic
+* GameResources
+* GameState
+* HighScoreController
+* MenuController
+* UtilityFunctions

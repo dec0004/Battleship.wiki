@@ -106,10 +106,10 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * Player > Score property - Add a brief comment describing why the score is calculated the way it is
 * MenuController - Fix spelling mistakes/grammatical errors
 * Ship - Fix spelling mistakes/grammatical errors in the summary
-* EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do
+* ~~EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do~~ Done - Hannah
 * DiscoveryController - Fix spelling mistakes/grammatical errors
 * GameController - Fix spelling mistakes/grammatical errors
-* DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for
+* ~~DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for~~ Done - Hannah
 * UtitilityFunctions - Add brief comments for each uncommented function
 
 ## NOTE:
@@ -127,17 +127,17 @@ Files left:
 * ~~Direction~~ Not needed
 * **ISeaGrid - NEEDS TO BE FIXED BEFORE WORKING ON COMMENTS**
 * ~~Player~~ Done - Huseyin
-* ResultOfAttack
-* SeaGrid
+* ~~ResultOfAttack~~ Done - Hannah
+* ~~SeaGrid~~ Done - Hannah
 * ~~SeaGridAdapter~~ Done - Huseyin
 * ~~Ship~~ Done - Huseyin
 * ~~ShipName~~ Not needed
 * ~~Tile~~ Done - Huseyin
 * ~~TileView~~ Done - Huseyin
-* DeploymentController
-* DiscoverController
-* EndingGameController
-* GameController
+* ~~DeploymentController~~ Done - Hannah
+* ~~ DiscoverController~~ Done - Hannah
+* ~~EndingGameController~~ Done - Hannah
+* ~~GameController~~ Done- Hannah
 * GameLogic
 * GameResources
 * GameState

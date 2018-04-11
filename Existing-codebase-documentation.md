@@ -32,9 +32,9 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 8. ~~Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.~~ Done - Huseyin
 
-9. GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.
+9. ~~GameResources > ShowMessage - It's hard to immediately understand what the function does or is used for exactly since there's not a single comment. Add a quick describing what it's used for.~~ Done - Huseyin
 
-10. MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours. 
+10. ~~MenuController - Both HandleMainMenuInput and HandleSetupMenuInput functions have the exact same comment, yet two clearly different behaviours.~~ Done - Added comments to better describe what HandleSetupMenuInput() does - Huseyin 
 
 11. MenuController - Comments use the word 'level' to refer to the height of menu buttons. Can be confusing since level can also refer to a game level, AI level, etc. Replace instances of level with height OR explicitly state that level refers to the height.
 

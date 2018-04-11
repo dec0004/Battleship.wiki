@@ -82,10 +82,10 @@ Will become:
 Some classes have too much space taken up by comments. Edit the classes below so that most of the comments are inline:
 
 * ~~TileView~~ Done - Huseyin
-* ResultOfAttack
-* AIOption
-* Direction
-* GameState
+* ~~ResultOfAttack~~ Done - Huseyin
+* ~~AIOption~~ Done - Huseyin
+* ~~Direction~~ Done - Huseyin
+* ~~GameState~~ Done - Huseyin
 
 &nbsp;
 

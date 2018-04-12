@@ -94,18 +94,18 @@ Some classes have too much space taken up by comments. Edit the classes below so
 Once each is completed, please strike through them. For example; ~~Add quick fixes section~~ 
 
 * ~~Tile - Reword the comment above the constructor~~ Done - Huseyin
-* Shipname - Fix spelling mistakes in the comments
-* AIOption - Reword the comment describing the Hard difficulty so it more accurately describes what it does.
+* ~~Shipname - Fix spelling mistakes in the comments~~
+* ~~AIOption - Reword the comment describing the Hard difficulty so it more accurately describes what it does.~~ Done - Hannah
 * AIPlayer - Fix spelling mistakes in the comments
-* AIMediumPlayer - Fix spelling mistakes in the comments
-* AIHardPlayer > Target class - Add a comment for the constructor
-* AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct
-* AIHardPlayer - Reword the comment for the RemoveShotsAround and ProcessHit functions so they're easier to read
-* AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function
+* ~~AIMediumPlayer - Fix spelling mistakes in the comments~~ Done - Hannah
+* ~~AIHardPlayer > Target class - Add a comment for the constructor~~ Done - Hannah
+* ~~AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct~~ Done - Hannah
+* ~~AIHardPlayer - Reword the comment for the RemoveShotsAround and ProcessHit functions so they're easier to read~~ Done - Hannah
+* ~~AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function~~ Done - Hannah
 * Player > Hits property - Add a brief comment describing what it does
 * Player > Score property - Add a brief comment describing why the score is calculated the way it is
 * ~~MenuController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
-* Ship - Fix spelling mistakes/grammatical errors in the summary
+* ~~Ship - Fix spelling mistakes/grammatical errors in the summary~~ Done - Hannah
 * ~~EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do~~ Done - Hannah
 * DiscoveryController - Fix spelling mistakes/grammatical errors
 * GameController - Fix spelling mistakes/grammatical errors
@@ -137,7 +137,7 @@ Files left:
 * ~~Tile~~ Done - Huseyin
 * ~~TileView~~ Done - Huseyin
 * ~~DeploymentController~~ Done - Hannah
-* ~~ DiscoverController~~ Done - Hannah
+* ~~DiscoverController~~ Done - Hannah
 * ~~EndingGameController~~ Done - Hannah
 * ~~GameController~~ Done- Hannah
 * ~~GameLogic~~ Not needed

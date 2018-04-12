@@ -111,7 +111,7 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * ~~GameController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 * ~~DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for~~ Done - Hannah
 * ~~UtitilityFunctions - Add brief comments for each uncommented function~~ Done - Hannah
-NOTE: line UtilityFunctions.AddAnimation(row, col, "Splash") - i think this name needs to be changed to 'Explosion' - please confirm
+NOTE: line UtilityFunctions.AddAnimation(row, col, "Splash") - i think this name needs to be changed to 'Explosion' - please confirm - **Yeah it looks like it. We'll have to note it for when we're working on the code**
 * ~~HighScoreController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 
 ## NOTE:

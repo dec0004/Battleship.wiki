@@ -20,8 +20,8 @@ Check the functions listed below* and compare both the old and new versions to s
 
 * ~~HandleDeploymentInput~~ - Done
 * ~~DoDeployClick~~ Done
-*
-*
+* ~~DrawDeployment~~ - Done - **NOTE: There were lines of code that were commented out. They no longer are in the new version**
+* ~~GetShipMouseOver~~ - Done
 
 ### Add more here
 

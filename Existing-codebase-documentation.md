@@ -26,9 +26,9 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 5. AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.
 
-6. Player - The comment summarising the player class the following text: "A Player can also attach." Complete the sentence.
+6. ~~Player - The comment summarising the player class the following text: "A Player can also attach." Complete the sentence.~~ Done - Huseyin
 
-7. Player - Both GetShipEnumerator and GetEnumerator functions have the same comment. This is most likely due to both the functions behaving exactly the same way. Either change one of the comments or remove one of the functions.
+7. ~~Player - Both GetShipEnumerator and GetEnumerator functions have the same comment. This is most likely due to both the functions behaving exactly the same way.~~ - **Non-issue regarding documentation. One of the functions will need to be removed later.**
 
 8. ~~Player > RandomizeDeployment - The comment above the for each loop has a spelling/grammatical mistake that makes it hard to read.~~ Done - Huseyin
 

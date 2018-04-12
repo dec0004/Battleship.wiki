@@ -22,5 +22,4 @@ List any functional issues in the game itself.
 ## Game rules/logic:
 
 * AI shows a hit when it missed(Jordan)
-* The AI and player get consecutive moves when a hit is recorded (Jordan)
 * No delay when AI gets a hit (Hannah)

@@ -44,7 +44,7 @@ tested three sites and one download program
 			<td> very good </td>
 			<td> very good </td>
 			<td> fast </td>
-			<td> 1000 lines </td>
+			<td> 1000 lines without paid account </td>
 			<td> required </td>
 			<td> </td>
 		</tr>

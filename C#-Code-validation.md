@@ -27,13 +27,11 @@ Check the functions listed below* and compare both the old and new versions to s
 
 * ~~HandleDiscoverInput~~ - Done
 * ~~DoAttack~~ - Done
-* ~~DrawDiscovery - Done
+* ~~DrawDiscovery~~ - Done
 
 ### EndingGameController
 
-*
-*
-*
+**NOTE: Needs to be fixed. This file is identical to DiscoveryController.cs for some reason. Check git history and revert.
 
 ### Add more here
 
@@ -51,3 +49,5 @@ Check the functions listed below* and compare both the old and new versions to s
 4. ISeaGrid.cs - Whole class file needs to be fixed
 
 5. Player > IsDestroyed - the property is missing code. Currently it returns nothing
+
+6. EndingGameController - Needs to be fixed. This file is identical to DiscoveryController.cs for some reason. Check git history and revert.

@@ -1,6 +1,37 @@
-This page is here to keep track of any issues created by converting the codebase to C#.
+## Validating that the code functions the same as before the conversion
 
-## Issues
+The steps that we will take to validate the code:
+
+### 1. Scan the files.
+
+Quickly scan through all the files to see if there are any obvious errors created by the conversion of the codebase. Add them to list below.
+
+### 2. Check functions.
+
+Check the functions listed below* and compare both the old and new versions to see if they behave the same way. Once done, cross them on the checklist below. **NOTE: What functions should we check?** 
+
+
+
+&nbsp;
+
+## Checklist
+
+### DeploymentController
+
+* ~~HandleDeploymentInput~~ - Done
+* ~~DoDeployClick~~ Done
+*
+*
+
+### Add more here
+
+### Add more here
+
+### Add more here
+
+&nbsp;
+
+## Issues that were found to be created by converting the codebase to C#.
 
 1. ~~Player.cs > RandomizeDeployment function - the nested if statement couldn't be translated. Needs to be fixed manually~~ Done - Hannah
 

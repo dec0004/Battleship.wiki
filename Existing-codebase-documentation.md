@@ -104,13 +104,15 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function
 * Player > Hits property - Add a brief comment describing what it does
 * Player > Score property - Add a brief comment describing why the score is calculated the way it is
-* MenuController - Fix spelling mistakes/grammatical errors
+* ~~MenuController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 * Ship - Fix spelling mistakes/grammatical errors in the summary
 * ~~EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do~~ Done - Hannah
 * DiscoveryController - Fix spelling mistakes/grammatical errors
 * GameController - Fix spelling mistakes/grammatical errors
 * ~~DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for~~ Done - Hannah
-* UtitilityFunctions - Add brief comments for each uncommented function
+* ~~UtitilityFunctions - Add brief comments for each uncommented function~~ Done - Hannah
+NOTE: line UtilityFunctions.AddAnimation(row, col, "Splash") - i think this name needs to be changed to 'Explosion' - please confirm
+* ~~HighScoreController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 
 ## NOTE:
 
@@ -138,9 +140,9 @@ Files left:
 * ~~ DiscoverController~~ Done - Hannah
 * ~~EndingGameController~~ Done - Hannah
 * ~~GameController~~ Done- Hannah
-* GameLogic
-* GameResources
-* GameState
-* HighScoreController
-* MenuController
-* UtilityFunctions
+* ~~GameLogic~~ Not needed
+* ~~GameResources~~ Done - Hannah
+* ~~GameState~~ Done - Hannah
+* ~~HighScoreController~~ Done - Hannah
+* ~~MenuController~~ Done - Hannah
+* ~~UtilityController~~ Done - Hannah

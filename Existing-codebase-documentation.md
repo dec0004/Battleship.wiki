@@ -102,8 +102,8 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * ~~AIHardPlayer - Update the comment above the AIStates enumeration so that it's correct~~ Done - Hannah
 * ~~AIHardPlayer - Reword the comment for the RemoveShotsAround and ProcessHit functions so they're easier to read~~ Done - Hannah
 * ~~AIHardPlayer - Fix spelling errors/grammatical mistakes in the comment describing the MoveToTopOfStack function~~ Done - Hannah
-* Player > Hits property - Add a brief comment describing what it does
-* Player > Score property - Add a brief comment describing why the score is calculated the way it is
+* ~~Player > Hits property - Add a brief comment describing what it does~~ Done - Huseyin
+* ~~Player > Score property - Add a brief comment describing why the score is calculated the way it is~~ Done - Huseyin
 * ~~MenuController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 * ~~Ship - Fix spelling mistakes/grammatical errors in the summary~~ Done - Hannah
 * ~~EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do~~ Done - Hannah

@@ -107,8 +107,8 @@ Once each is completed, please strike through them. For example; ~~Add quick fix
 * ~~MenuController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 * ~~Ship - Fix spelling mistakes/grammatical errors in the summary~~ Done - Hannah
 * ~~EndingGameController - Add quick comment explaining what the DrawField and DrawSmallField functions do~~ Done - Hannah
-* DiscoveryController - Fix spelling mistakes/grammatical errors
-* GameController - Fix spelling mistakes/grammatical errors
+* ~~DiscoveryController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
+* ~~GameController - Fix spelling mistakes/grammatical errors~~ Done - Hannah
 * ~~DeploymentController > HandleDeploymentInput - Add brief inline comments to each of the MouseInRectangle functions stating which button they're for~~ Done - Hannah
 * ~~UtitilityFunctions - Add brief comments for each uncommented function~~ Done - Hannah
 NOTE: line UtilityFunctions.AddAnimation(row, col, "Splash") - i think this name needs to be changed to 'Explosion' - please confirm

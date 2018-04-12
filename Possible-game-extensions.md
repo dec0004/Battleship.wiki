@@ -16,4 +16,6 @@
 16. volume control (Esther)
 17. option to forfeit (Esther)
 18. option to change difficulty on ship placement screen (Esther)
+19. option to pick who goes first (Esther)
+20. allow more than three letters of name on high score screen (Esther)
 

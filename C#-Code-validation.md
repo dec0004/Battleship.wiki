@@ -31,7 +31,7 @@ Check the functions listed below* and compare both the old and new versions to s
 
 ### EndingGameController
 
-**NOTE: Needs to be fixed. This file is identical to DiscoveryController.cs for some reason. Check git history and revert.**
+**NOTE: Needs to be fixed. This file is identical to DiscoveryController.cs for some reason. Check git history and revert to an older version if possible.**
 
 ### Add more here
 

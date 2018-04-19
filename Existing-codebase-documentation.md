@@ -22,9 +22,9 @@ Some comments in the code have grammatical errors or simply don't explain well e
 
 3. ~~AIHardPlayer > Target class > Source property - Comment should better describe what the Source property is and what it's used for.~~ Done - Huseyin
 
-4. AIHardPlayer > ProcessDestroy function - Add a comment that states the purpose of the foundOriginal variable.
+4. ~~AIHardPlayer > ProcessDestroy function - Add a comment that states the purpose of the foundOriginal variable.~~ Non-issue
 
-5. AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.
+5. ~~AIHardPlayer > ProcessDestroy function - The comment about the if statement doesn't properly explain what it does. Reword it so it's easier to understand. Also add more for the foreach statement.~~ Non-issue
 
 6. ~~Player - The comment summarising the player class the following text: "A Player can also attach." Complete the sentence.~~ Done - Huseyin
 
